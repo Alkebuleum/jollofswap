@@ -53,6 +53,10 @@ node <alke-app>/tools/network-log.mjs add \
   --title "One plain line" --summary "1-3 plain sentences: what changed for people." [--public]
 ```
 
+- **Catch up first:** when you start working in this repo (or when asked to check the log), run
+  `node <alke-app>/tools/network-log.mjs list --project jollofswap --days 60` and compare it with `git log` since the last entry.
+  If major milestones are missing, list them for the person in one short message and log only the ones they
+  approve. Nothing missing → say nothing.
 - Major only: not small fixes, refactors, tests or work in progress.
 - `--area`: network · dev · team · foundation · community. `--status`: live · in_development · planned · done.
 - `--public` only when the community may read it (Kedo may use it in emails); without it, it stays team only.
